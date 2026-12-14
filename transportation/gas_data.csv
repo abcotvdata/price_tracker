@@ -1,5 +1,4 @@
 location,state_abbreviation,state_spelled_out,region,category,date,value,inflation_adjustment,value_inflation_adjusted,date_updated
-United States,US,United States,United States,"Regular Gasoline, All Formulations",2016-12-05,2.208,1.4,3.09,2016-12-06
 United States,US,United States,United States,"Regular Gasoline, All Formulations",2016-12-12,2.236,1.4,3.13,2016-12-13
 United States,US,United States,United States,"Regular Gasoline, All Formulations",2016-12-19,2.264,1.4,3.17,2016-12-20
 United States,US,United States,United States,"Regular Gasoline, All Formulations",2016-12-26,2.309,1.4,3.23,2016-12-27
@@ -522,7 +521,6 @@ United States,US,United States,United States,"Regular Gasoline, All Formulations
 United States,US,United States,United States,"Regular Gasoline, All Formulations",2026-11-23,3.642,1,3.64,2026-11-24
 United States,US,United States,United States,"Regular Gasoline, All Formulations",2026-11-30,3.505,1,3.5,2026-12-01
 United States,US,United States,United States,"Regular Gasoline, All Formulations",2026-12-07,3.464,1,3.46,2026-12-08
-New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -1045,7 +1043,6 @@ New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formul
 New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 New York-Newark-Jersey City,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -1568,7 +1565,6 @@ Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All F
 Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Los Angeles-Long Beach-Anaheim,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -2091,7 +2087,6 @@ Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations
 Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Chicago-Naperville-Elgin,IL,Illinois,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -2614,7 +2609,6 @@ Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulati
 Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Dallas-Fort Worth-Arlington,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -3137,7 +3131,6 @@ Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formul
 Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Houston-Pasadena-The Woodlands,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -3660,7 +3653,6 @@ Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoli
 Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Washington-Arlington-Alexandria,DC,"Washington, D.C.",East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -4183,7 +4175,6 @@ Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All
 Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Philadelphia-Camden-Wilmington,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -4706,7 +4697,6 @@ Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formu
 Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Atlanta-Sandy Springs-Roswell,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -5229,7 +5219,6 @@ Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, A
 Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Miami-Fort Lauderdale-West Palm Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -5752,7 +5741,6 @@ Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations"
 Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Phoenix-Mesa-Chandler,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -6275,7 +6263,6 @@ Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formu
 Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Boston-Cambridge-Newton,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -6798,7 +6785,6 @@ San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Fo
 San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 San Francisco-Oakland-Fremont,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -7321,7 +7307,6 @@ Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All
 Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Riverside-San Bernardino-Ontario,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -7844,7 +7829,6 @@ Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations"
 Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Detroit-Warren-Dearborn,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -8367,7 +8351,6 @@ Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulat
 Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Seattle-Tacoma-Bellevue,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -8890,7 +8873,6 @@ Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All For
 Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Minneapolis-St. Paul-Bloomington,MN,Minnesota,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -9413,7 +9395,6 @@ San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All F
 San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 San Diego-Chula Vista-Carlsbad,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -9936,7 +9917,6 @@ Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All For
 Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Tampa-St. Petersburg-Clearwater,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-05,2.12,1.4,2.97,2016-12-06
 Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-12,2.122,1.4,2.97,2016-12-13
 Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-19,2.135,1.4,2.99,2016-12-20
 Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-26,2.175,1.4,3.04,2016-12-27
@@ -10459,7 +10439,6 @@ Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formu
 Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-23,3.502,1,3.5,2026-11-24
 Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-30,3.362,1,3.36,2026-12-01
 Denver-Aurora-Centennial,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2026-12-07,3.26,1,3.26,2026-12-08
-Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -10982,7 +10961,6 @@ Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulat
 Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Baltimore-Columbia-Towson,MD,Maryland,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -11505,7 +11483,6 @@ St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.
 St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 St. Louis,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -12028,7 +12005,6 @@ Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulati
 Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Orlando-Kissimmee-Sanford,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -12551,7 +12527,6 @@ Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All F
 Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Charlotte-Concord-Gastonia,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -13074,7 +13049,6 @@ San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulation
 San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 San Antonio-New Braunfels,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -13597,7 +13571,6 @@ Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formula
 Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Portland-Vancouver-Hillsboro,OR,Oregon,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -14120,7 +14093,6 @@ Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-
 Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Pittsburgh,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -14643,7 +14615,6 @@ Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Form
 Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Sacramento-Roseville-Folsom,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -15166,7 +15137,6 @@ Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulat
 Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Austin-Round Rock-San Marcos,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -15689,7 +15659,6 @@ Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All 
 Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Las Vegas-Henderson-North Las Vegas,NV,Nevada,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -16212,7 +16181,6 @@ Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604
 Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Cincinnati,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -16735,7 +16703,6 @@ Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-11-16,
 Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Kansas City,MO,Missouri,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -17258,7 +17225,6 @@ Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,
 Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Cleveland,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -17781,7 +17747,6 @@ Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,1
 Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Columbus,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -18304,7 +18269,6 @@ Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulat
 Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Indianapolis-Carmel-Greenwood,IN,Indiana,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -18827,7 +18791,6 @@ Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasolin
 Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Nashville-Davidson--Murfreesboro--Franklin,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -19350,7 +19313,6 @@ San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All F
 San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 San Jose-Sunnyvale-Santa Clara,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -19873,7 +19835,6 @@ Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All 
 Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Virginia Beach-Chesapeake-Norfolk,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -20396,7 +20357,6 @@ Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulation
 Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Providence-Warwick,RI,Rhode Island,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -20919,7 +20879,6 @@ Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-
 Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Jacksonville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -21442,7 +21401,6 @@ Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",202
 Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Milwaukee-Waukesha,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -21965,7 +21923,6 @@ Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2
 Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Raleigh-Cary,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -22488,7 +22445,6 @@ Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-11-1
 Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Oklahoma City,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -23011,7 +22967,6 @@ Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulati
 Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Louisville/Jefferson County,KY,Kentucky,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -23534,7 +23489,6 @@ Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.6
 Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Memphis,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -24057,7 +24011,6 @@ Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-11-16,
 Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Richmond,VA,Virginia,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-05,2.12,1.4,2.97,2016-12-06
 Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-12,2.122,1.4,2.97,2016-12-13
 Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-19,2.135,1.4,2.99,2016-12-20
 Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-26,2.175,1.4,3.04,2016-12-27
@@ -24580,7 +24533,6 @@ Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations
 Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-23,3.502,1,3.5,2026-11-24
 Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-30,3.362,1,3.36,2026-12-01
 Salt Lake City-Murray,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-12-07,3.26,1,3.26,2026-12-08
-Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -25103,7 +25055,6 @@ Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-16
 Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Birmingham,AL,Alabama,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -25626,7 +25577,6 @@ Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-16,
 Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Fresno,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -26149,7 +26099,6 @@ Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",
 Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Buffalo-Cheektowaga,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -26672,7 +26621,6 @@ Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formula
 Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Grand Rapids-Wyoming-Kentwood,MI,Michigan,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -27195,7 +27143,6 @@ Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline
 Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Hartford-West Hartford-East Hartford,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -27718,7 +27665,6 @@ Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-16
 Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Rochester,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -28241,7 +28187,6 @@ Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-11-16,4.9
 Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Tucson,AZ,Arizona,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -28764,7 +28709,6 @@ Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,
 Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Tulsa,OK,Oklahoma,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -29287,7 +29231,6 @@ Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2026-11
 Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Urban Honolulu,HI,Hawaii,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -29810,7 +29753,6 @@ New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations
 New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 New Orleans-Metairie,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -30333,7 +30275,6 @@ Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,
 Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Omaha,NE,Nebraska,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -30856,7 +30797,6 @@ Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All For
 Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Bridgeport-Stamford-Danbury,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -31379,7 +31319,6 @@ Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Fo
 Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Greenville-Anderson-Greer,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -31902,7 +31841,6 @@ Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3
 Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Knoxville,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -32425,7 +32363,6 @@ Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2026-1
 Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Albuquerque,NM,New Mexico,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -32948,7 +32885,6 @@ Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations"
 Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Bakersfield-Delano,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -33471,7 +33407,6 @@ Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulatio
 Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Albany-Schenectady-Troy,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -33994,7 +33929,6 @@ McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations
 McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 McAllen-Edinburg-Mission,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -34517,7 +34451,6 @@ Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-11
 Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Baton Rouge,LA,Louisiana,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -35040,7 +34973,6 @@ El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-16,3.29
 El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 El Paso,TX,Texas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -35563,7 +35495,6 @@ Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All For
 Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Allentown-Bethlehem-Easton,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -36086,7 +36017,6 @@ North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formu
 North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 North Port-Bradenton-Sarasota,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -36609,7 +36539,6 @@ Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-
 Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Worcester,MA,Massachusetts,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -37132,7 +37061,6 @@ Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-
 Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Columbia,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -37655,7 +37583,6 @@ Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All For
 Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Oxnard-Thousand Oaks-Ventura,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -38178,7 +38105,6 @@ Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All 
 Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Charleston-North Charleston,SC,South Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -38701,7 +38627,6 @@ Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations
 Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Dayton-Kettering-Beavercreek,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -39224,7 +39149,6 @@ Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations"
 Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Cape Coral-Fort Myers,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-05,2.12,1.4,2.97,2016-12-06
 Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-12,2.122,1.4,2.97,2016-12-13
 Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-19,2.135,1.4,2.99,2016-12-20
 Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-26,2.175,1.4,3.04,2016-12-27
@@ -39747,7 +39671,6 @@ Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-
 Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-23,3.502,1,3.5,2026-11-24
 Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-30,3.362,1,3.36,2026-12-01
 Boise City,ID,Idaho,Rocky Mountain,"Regular Gasoline, All Formulations",2026-12-07,3.26,1,3.26,2026-12-08
-Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -40270,7 +40193,6 @@ Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2026
 Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Stockton-Lodi,CA,California,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -40793,7 +40715,6 @@ Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formul
 Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Greensboro-High Point,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -41316,7 +41237,6 @@ Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations"
 Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Lakeland-Winter Haven,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-05,2.12,1.4,2.97,2016-12-06
 Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-12,2.122,1.4,2.97,2016-12-13
 Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-19,2.135,1.4,2.99,2016-12-20
 Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-26,2.175,1.4,3.04,2016-12-27
@@ -41839,7 +41759,6 @@ Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations"
 Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-23,3.502,1,3.5,2026-11-24
 Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-30,3.362,1,3.36,2026-12-01
 Colorado Springs,CO,Colorado,Rocky Mountain,"Regular Gasoline, All Formulations",2026-12-07,3.26,1,3.26,2026-12-08
-Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -42362,7 +42281,6 @@ Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, A
 Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Little Rock-North Little Rock-Conway,AR,Arkansas,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -42885,7 +42803,6 @@ Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",
 Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Des Moines-West Des Moines,IA,Iowa,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -43408,7 +43325,6 @@ Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All 
 Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Kiryas Joel-Poughkeepsie-Newburgh,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -43931,7 +43847,6 @@ Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,1,3.
 Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Akron,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-05,2.12,1.4,2.97,2016-12-06
 Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-12,2.122,1.4,2.97,2016-12-13
 Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-19,2.135,1.4,2.99,2016-12-20
 Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-26,2.175,1.4,3.04,2016-12-27
@@ -44454,7 +44369,6 @@ Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026
 Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-23,3.502,1,3.5,2026-11-24
 Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-30,3.362,1,3.36,2026-12-01
 Provo-Orem-Lehi,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-12-07,3.26,1,3.26,2026-12-08
-Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -44977,7 +44891,6 @@ Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All 
 Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Deltona-Daytona Beach-Ormond Beach,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -45500,7 +45413,6 @@ Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.6
 Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Madison,WI,Wisconsin,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -46023,7 +45935,6 @@ Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",
 Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Winston-Salem,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -46546,7 +46457,6 @@ Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-16,
 Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Syracuse,NY,New York,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -47069,7 +46979,6 @@ Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,
 Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Wichita,KS,Kansas,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-05,2.12,1.4,2.97,2016-12-06
 Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-12,2.122,1.4,2.97,2016-12-13
 Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-19,2.135,1.4,2.99,2016-12-20
 Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2016-12-26,2.175,1.4,3.04,2016-12-27
@@ -47592,7 +47501,6 @@ Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-16,3.6
 Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-23,3.502,1,3.5,2026-11-24
 Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-11-30,3.362,1,3.36,2026-12-01
 Ogden,UT,Utah,Rocky Mountain,"Regular Gasoline, All Formulations",2026-12-07,3.26,1,3.26,2026-12-08
-Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -48115,7 +48023,6 @@ Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formu
 Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Palm Bay-Melbourne-Titusville,FL,Florida,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -48638,7 +48545,6 @@ Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulation
 Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Augusta-Richmond County,GA,Georgia,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-05,1.979,1.4,2.77,2016-12-06
 Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-12,2.008,1.4,2.81,2016-12-13
 Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-19,2.053,1.4,2.87,2016-12-20
 Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2016-12-26,2.08,1.4,2.91,2016-12-27
@@ -49161,7 +49067,6 @@ Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-1
 Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-23,3.125,1,3.12,2026-11-24
 Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2026-11-30,3.065,1,3.06,2026-12-01
 Jackson,MS,Mississippi,Gulf Coast,"Regular Gasoline, All Formulations",2026-12-07,3.003,1,3,2026-12-08
-Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -49684,7 +49589,6 @@ Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-16,3.604,1,3
 Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Toledo,OH,Ohio,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -50207,7 +50111,6 @@ Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulatio
 Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Harrisburg-Carlisle,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -50730,7 +50633,6 @@ Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulati
 Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Durham-Chapel Hill,NC,North Carolina,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-05,2.571,1.4,3.6,2016-12-06
 Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-12,2.556,1.4,3.58,2016-12-13
 Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-19,2.563,1.4,3.59,2016-12-20
 Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2016-12-26,2.592,1.4,3.63,2016-12-27
@@ -51253,7 +51155,6 @@ Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulati
 Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2026-11-23,4.805,1,4.8,2026-11-24
 Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2026-11-30,4.693,1,4.69,2026-12-01
 Spokane-Spokane Valley,WA,Washington,West Coast,"Regular Gasoline, All Formulations",2026-12-07,4.614,1,4.61,2026-12-08
-Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-05,2.107,1.4,2.95,2016-12-06
 Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-12,2.162,1.4,3.03,2016-12-13
 Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-19,2.192,1.4,3.07,2016-12-20
 Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2016-12-26,2.28,1.4,3.19,2016-12-27
@@ -51776,7 +51677,6 @@ Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-16
 Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-23,3.38,1,3.38,2026-11-24
 Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-11-30,3.187,1,3.19,2026-12-01
 Chattanooga,TN,Tennessee,Midwest,"Regular Gasoline, All Formulations",2026-12-07,3.166,1,3.17,2026-12-08
-Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
@@ -52299,7 +52199,6 @@ Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formula
 Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-23,3.582,1,3.58,2026-11-24
 Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-11-30,3.449,1,3.45,2026-12-01
 Scranton--Wilkes-Barre,PA,Pennsylvania,East Coast,"Regular Gasoline, All Formulations",2026-12-07,3.425,1,3.42,2026-12-08
-New Haven,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-05,2.231,1.4,3.12,2016-12-06
 New Haven,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-12,2.259,1.4,3.16,2016-12-13
 New Haven,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-19,2.29,1.4,3.21,2016-12-20
 New Haven,CT,Connecticut,East Coast,"Regular Gasoline, All Formulations",2016-12-26,2.313,1.4,3.24,2016-12-27
