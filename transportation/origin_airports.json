@@ -618,17 +618,6 @@
     ]
   },
   {
-    "city1": "Grand Forks, ND",
-    "state_abbr": "ND",
-    "state_full": "North Dakota",
-    "airports": [
-      {
-        "airport_1": "GFK",
-        "origin_airport_name": "Grand Forks International"
-      }
-    ]
-  },
-  {
     "city1": "Grand Rapids, MI",
     "state_abbr": "MI",
     "state_full": "Michigan",
